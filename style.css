@@ -1,0 +1,680 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 10px;
+  position: relative;
+}
+
+.main .desktop {
+  display: flex;
+  flex-direction: column;
+  height: 1024px;
+  align-items: flex-start;
+  gap: 1px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.main .nav-bar {
+  display: flex;
+  align-items: center;
+  padding: 5px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.main .logo {
+  position: relative;
+  width: 132px;
+  height: 100px;
+}
+
+.main .menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.main .frame {
+  width: 220px;
+  position: relative;
+  height: 90px;
+}
+
+.main .text-wrapper {
+  position: absolute;
+  top: 10px;
+  left: 38px;
+  width: 182px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .div-wrapper {
+  width: 220px;
+  overflow: hidden;
+  position: relative;
+  height: 90px;
+}
+
+.main .div {
+  position: absolute;
+  top: 9px;
+  left: 40px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.main .frame-2 {
+  width: 256px;
+  position: relative;
+  height: 90px;
+}
+
+.main .text-wrapper-2 {
+  position: absolute;
+  top: 9px;
+  left: 27px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.main .text-wrapper-3 {
+  position: absolute;
+  top: 9px;
+  left: 45px;
+  width: 129px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.main .icon {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.main .cart {
+  position: relative;
+  width: 114px;
+  height: 101px;
+}
+
+.main .search {
+  position: relative;
+  width: 246px;
+  height: 101px;
+}
+
+.main .danh-mc-sn-phm {
+  position: relative;
+  width: 1440px;
+  height: 326px;
+  overflow: hidden;
+}
+
+.main .text-wrapper-4 {
+  position: absolute;
+  top: 27px;
+  left: 520px;
+  font-family: "Montserrat-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.main .card-list {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  position: absolute;
+  top: 111px;
+  left: 108px;
+}
+
+.main .div-2 {
+  display: flex;
+  flex-direction: column;
+  width: 208px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.main .img {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 147px;
+  object-fit: cover;
+}
+
+.main .text-wrapper-5 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .rectangle {
+  position: absolute;
+  top: 324px;
+  left: 0;
+  width: 374px;
+  height: 602px;
+  background-color: #d9d9d9;
+}
+
+.main .b-su-tp {
+  position: relative;
+  width: 1440px;
+  height: 598px;
+}
+
+.main .text-wrapper-6 {
+  position: absolute;
+  top: 22px;
+  left: 599px;
+  width: 241px;
+  font-family: "Montserrat-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.main .BST {
+  display: inline-flex;
+  align-items: center;
+  gap: 26px;
+  position: absolute;
+  top: 103px;
+  left: 63px;
+}
+
+.main .BST-sandal {
+  display: flex;
+  flex-direction: column;
+  width: 292px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.main .BST-sandal-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 359px;
+  object-fit: cover;
+}
+
+.main .top-sandal {
+  position: relative;
+  width: 260px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .div-3 {
+  display: flex;
+  flex-direction: column;
+  width: 323px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.main .img-2 {
+  position: relative;
+  width: 292px;
+  height: 359px;
+  object-fit: cover;
+}
+
+.main .text-wrapper-7 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .BST-boot {
+  position: relative;
+  width: 300px;
+  height: 367px;
+  object-fit: cover;
+}
+/* =============================================
+   ORIGINAL CSS INJECTED BELOW
+   ============================================= */
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 10px;
+  position: relative;
+}
+
+.main .desktop {
+  display: flex;
+  flex-direction: column;
+  height: 1024px;
+  align-items: flex-start;
+  gap: 1px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.main .nav-bar {
+  display: flex;
+  align-items: center;
+  padding: 5px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  list-style: none;
+  margin: 0;
+}
+
+.main .logo {
+  position: relative;
+  width: 132px;
+  height: 100px;
+}
+
+/* =============================================
+   MENU: reset ul/li styles, keep visual layout
+   ============================================= */
+.main .menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main .menu li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main .frame {
+  width: 220px;
+  position: relative;
+  height: 90px;
+}
+
+.main .text-wrapper {
+  position: absolute;
+  top: 10px;
+  left: 38px;
+  width: 182px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  text-decoration: none;
+  display: block;
+}
+
+.main .div-wrapper {
+  width: 220px;
+  overflow: hidden;
+  position: relative;
+  height: 90px;
+}
+
+.main .div {
+  position: absolute;
+  top: 9px;
+  left: 40px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+  text-decoration: none;
+  display: block;
+}
+
+.main .frame-2 {
+  width: 256px;
+  position: relative;
+  height: 90px;
+}
+
+.main .text-wrapper-2 {
+  position: absolute;
+  top: 9px;
+  left: 27px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+  text-decoration: none;
+  display: block;
+}
+
+.main .text-wrapper-3 {
+  position: absolute;
+  top: 9px;
+  left: 45px;
+  width: 129px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+  text-decoration: none;
+  display: block;
+}
+
+.main .icon {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+/* Search button reset */
+.main .search-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.main .cart {
+  position: relative;
+  width: 114px;
+  height: 101px;
+}
+
+.main .search {
+  position: relative;
+  width: 246px;
+  height: 101px;
+}
+
+.main .danh-mc-sn-phm {
+  position: relative;
+  width: 1440px;
+  height: 326px;
+  overflow: hidden;
+}
+
+.main .text-wrapper-4 {
+  position: absolute;
+  top: 27px;
+  left: 520px;
+  font-family: "Montserrat-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* =============================================
+   CARD LIST: reset ul/li styles
+   ============================================= */
+.main .card-list {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  position: absolute;
+  top: 111px;
+  left: 108px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main .card-list li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main .div-2 {
+  display: flex;
+  flex-direction: column;
+  width: 208px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+/* Reset anchor inside card items */
+.main .div-2 a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.main .img {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 147px;
+  object-fit: cover;
+}
+
+.main .text-wrapper-5 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .rectangle {
+  position: absolute;
+  top: 324px;
+  left: 0;
+  width: 374px;
+  height: 602px;
+  background-color: #d9d9d9;
+}
+
+.main .b-su-tp {
+  position: relative;
+  width: 1440px;
+  height: 598px;
+}
+
+.main .text-wrapper-6 {
+  position: absolute;
+  top: 22px;
+  left: 599px;
+  width: 241px;
+  font-family: "Montserrat-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 35px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* =============================================
+   BST LIST: reset ul/li styles
+   ============================================= */
+.main .BST {
+  display: inline-flex;
+  align-items: center;
+  gap: 26px;
+  position: absolute;
+  top: 103px;
+  left: 63px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main .BST li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main .BST-sandal {
+  display: flex;
+  flex-direction: column;
+  width: 292px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+/* Reset anchor inside BST items */
+.main .BST-sandal a,
+.main .div-3 a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.main .BST-sandal-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 359px;
+  object-fit: cover;
+}
+
+.main .top-sandal {
+  position: relative;
+  width: 260px;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .div-3 {
+  display: flex;
+  flex-direction: column;
+  width: 323px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.main .img-2 {
+  position: relative;
+  width: 292px;
+  height: 359px;
+  object-fit: cover;
+}
+
+.main .text-wrapper-7 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Montserrat-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 35px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+}
+
+.main .BST-boot {
+  position: relative;
+  width: 300px;
+  height: 367px;
+  object-fit: cover;
+}
